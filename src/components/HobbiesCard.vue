@@ -4,7 +4,7 @@ import type { ExternalLink } from '@/data/types'
 defineProps<{
   title: string
   hobbies: string[]
-  link: ExternalLink
+  links: ExternalLink[]
 }>()
 </script>
 
@@ -13,7 +13,14 @@ defineProps<{
     <h2 class="hobbies-title">{{ title }}</h2>
     <div class="hobbies-list">
       <span v-for="hobby in hobbies" :key="hobby" class="pill">{{ hobby }}</span>
-      <a class="pill pill-link" :href="link.href" target="_blank" rel="noopener">
+      <a
+        v-for="link in links"
+        :key="link.href"
+        class="pill pill-link"
+        :href="link.href"
+        target="_blank"
+        rel="noopener"
+      >
         {{ link.label }} ↗
       </a>
     </div>

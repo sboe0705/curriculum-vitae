@@ -128,7 +128,7 @@ export interface UiStrings {
   skillGroups: SkillGroup[]
   hobbiesTitle: string
   hobbies: string[]
-  hobbyLink: ExternalLink
+  hobbyLinks: ExternalLink[]
   languagesTitle: string
   languages: LanguageSkill[]
   heroFacts: LabelledValue[]

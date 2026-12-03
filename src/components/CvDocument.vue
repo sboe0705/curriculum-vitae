@@ -35,9 +35,8 @@ const sections = computed(() => [
 ])
 
 /** On paper a link has to spell itself out. */
-const hobbyLinkUrl = computed(() =>
-  t.value.hobbyLink.href.replace(/^https?:\/\//, '').replace(/\/$/, ''),
-)
+const linkUrl = (href: string) =>
+  href.replace(/^https?:\/\//, '').replace(/\/$/, '').replace(/\?.*$/, '')
 </script>
 
 <template>
@@ -121,9 +120,11 @@ const hobbyLinkUrl = computed(() =>
     <section class="doc-section">
       <h2 class="doc-section-title">{{ t.hobbiesTitle }}</h2>
       <p>
-        {{ t.hobbies.join(' · ') }} ·
-        <a :href="t.hobbyLink.href">{{ t.hobbyLink.label }}</a>
-        <span class="doc-url"> ({{ hobbyLinkUrl }})</span>
+        {{ t.hobbies.join(' · ') }}
+        <template v-for="link in t.hobbyLinks" :key="link.href">
+          · <a :href="link.href">{{ link.label }}</a>
+          <span class="doc-url"> ({{ linkUrl(link.href) }})</span>
+        </template>
       </p>
     </section>
   </article>

@@ -21,7 +21,7 @@ const { t } = useLanguage()
         </div>
       </div>
 
-      <HobbiesCard :title="t.hobbiesTitle" :hobbies="t.hobbies" :link="t.hobbyLink" />
+      <HobbiesCard :title="t.hobbiesTitle" :hobbies="t.hobbies" :links="t.hobbyLinks" />
     </div>
 
     <LanguagesCard :title="t.languagesTitle" :languages="t.languages" />
