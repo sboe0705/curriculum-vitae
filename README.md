@@ -132,8 +132,8 @@ translation. Neither has been reviewed by a lawyer — see the checklist below.
 
 The palette is red (`#d80032`) and navy (`#2b2d42`) with a blue-grey highlight (`#8d99ae`)
 and a near-white blue second ground (`#edf2f4`), chosen by the site's owner. The purple in the
-shirt's check was recoloured red in the shipped portrait to match; `portrait-source.jpg` still
-shows the original purple. See `CLAUDE.md` for the accessibility measurements.
+shirt's check was recoloured red and the white background toned to `#edf2f4` in the shipped
+portrait; `portrait-source.jpg` is the untouched original. See `CLAUDE.md` for the accessibility measurements.
 
 Everything lives in `src/styles/tokens.css`. No component contains a raw hex value, so
 recolouring the site is a one-file edit.

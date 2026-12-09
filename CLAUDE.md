@@ -57,7 +57,9 @@ called `--red-base` holding a blue is how a palette rots.
 images were cut from (x 1150–2245, y 15–1315, scaled to 640×760). It is kept only so a re-crop
 needs nothing external. It still shows the original purple-and-navy check shirt: in the shipped
 crops the purple (hue ≈300°) was shifted to the red of `--accent-base` (346°), keeping
-saturation and brightness, so a re-crop has to repeat that step.
+saturation and brightness, and the white studio background was toned to `--support-tint`
+(`#edf2f4`) so the photo frame stays visible on the light page card. A re-crop has to repeat
+both steps.
 
 **Nothing may import it.** Vite bundles what is imported: importing it would quadruple the
 payload. The shipped `portrait.webp` / `portrait.jpg` are stripped of all metadata; the source
