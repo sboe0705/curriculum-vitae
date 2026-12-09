@@ -130,8 +130,6 @@ export const cv: CvData = {
           name: 'Englisch',
           level: 'Fließend — internationale Projekte in UK, USA, Australien',
         },
-        { name: 'Französisch', level: 'Anfänger — seit einem Jahr in der Freizeit' },
-        { name: 'Spanisch', level: 'Anfänger — seit einem halben Jahr in der Freizeit' },
       ],
       heroFacts: [
         { k: 'Standort', v: 'Region Stuttgart' },
@@ -272,8 +270,6 @@ export const cv: CvData = {
           name: 'English',
           level: 'Fluent — international projects in the UK, USA and Australia',
         },
-        { name: 'French', level: 'Beginner — learning in my own time for a year' },
-        { name: 'Spanish', level: 'Beginner — learning in my own time for six months' },
       ],
       heroFacts: [
         { k: 'Location', v: 'Stuttgart region' },
