@@ -129,10 +129,10 @@ translation. Neither has been reviewed by a lawyer — see the checklist below.
 
 ## Colours
 
-The palette is led by a steel blue (`#17607f`) with a graphite second voice and a light
-cornflower highlight (`#a8c4ee`) sampled from the shirt — all three drawn from the portrait.
-This is a deliberate departure from the original design, which led with green; see `CLAUDE.md`
-for the reasoning and the accessibility measurements behind it.
+The palette is red (`#d80032`) and navy (`#2b2d42`) with a blue-grey highlight (`#8d99ae`)
+and a near-white blue second ground (`#edf2f4`), chosen by the site's owner. The shirt in the
+shipped portrait was recoloured red to match; `portrait-source.jpg` still shows the original
+blue. See `CLAUDE.md` for the accessibility measurements.
 
 Everything lives in `src/styles/tokens.css`. No component contains a raw hex value, so
 recolouring the site is a one-file edit.

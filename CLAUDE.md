@@ -55,6 +55,8 @@ called `--red-base` holding a blue is how a palette rots.
 
 `src/assets/portrait-source.jpg` is the uncropped original (1789×2683) the two hero images and
 every measurement above were derived from. It is kept only so a re-crop needs nothing external.
+It still shows the original blue shirt: the shipped crops were recoloured red to match the
+palette, so a re-crop has to repeat that step.
 
 **Nothing may import it.** Vite bundles what is imported, and the source still carries its
 camera EXIF (make, model, exposure — no GPS), whereas the shipped `portrait.webp` /
