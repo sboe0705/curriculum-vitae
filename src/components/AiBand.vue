@@ -104,6 +104,11 @@ const { t } = useLanguage()
 }
 
 @media screen and (max-width: 560px) {
+  /* On a phone the 85% measure only wastes width. */
+  .ai-body {
+    max-width: none;
+  }
+
   .ai-band {
     padding: 26px 18px;
   }

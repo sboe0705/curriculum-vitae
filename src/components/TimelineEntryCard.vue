@@ -238,6 +238,11 @@ function toggle() {
 }
 
 @media screen and (max-width: 560px) {
+  /* On a phone the 85% measure only wastes width. */
+  .entry-summary {
+    max-width: none;
+  }
+
   .entry {
     padding: 20px 16px;
   }
