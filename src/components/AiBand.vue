@@ -60,10 +60,10 @@ const { t } = useLanguage()
   letter-spacing: -0.02em;
 }
 
-/* The handoff capped this at 44ch; the owner chose 90% of the column, as for
+/* The handoff capped this at 44ch; the owner chose 85% of the column, as for
    the timeline summaries. */
 .ai-body {
-  max-width: 90%;
+  max-width: 85%;
   margin-top: 12px;
   font-size: 15.5px;
   line-height: 1.55;

@@ -166,9 +166,9 @@ function toggle() {
 }
 
 /* The handoff capped this at 62ch, which left the summary visibly short of
-   the bullet grid on tablets; the owner chose 90% of the column instead. */
+   the bullet grid on tablets; the owner chose 85% of the column instead. */
 .entry-summary {
-  max-width: 90%;
+  max-width: 85%;
   font-size: 15.5px;
   line-height: 1.55;
   text-wrap: pretty;
