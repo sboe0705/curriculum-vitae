@@ -60,8 +60,9 @@ const { t } = useLanguage()
   letter-spacing: -0.02em;
 }
 
+/* The handoff capped this at 44ch; the owner chose full width, as for the
+   timeline summaries. */
 .ai-body {
-  max-width: 44ch;
   margin-top: 12px;
   font-size: 15.5px;
   line-height: 1.55;
