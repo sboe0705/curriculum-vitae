@@ -44,12 +44,12 @@ What carries over from it, and must be respected:
 ### The palette
 
 Every metric follows the handoff; the colours do not. The palette was chosen by the site's owner
-(coolors.co `5bba6f-3fa34d-2a9134-137547-054a29`), replacing an interim steel blue. White text
-sits only on the two darkest steps: `--accent-base` (`#137547`) is 5.73:1 and `--accent-deep`
-(`#054a29`) 10.41:1 against white.
+(coolors.co `2b2d42-8d99ae-edf2f4-ef233c-d80032`), replacing earlier blue and green versions.
+White text sits only on `--accent-base` (`#d80032`, 5.30:1) and `--accent-deep` (`#2b2d42`,
+13.49:1). `#ef233c` is only 4.22:1 against white and is therefore a decorative border only.
 
 The token names are roles (`--accent-*`, `--support-*`), not hues. Keep it that way: a token
-called `--blue-base` holding a green is how a palette rots.
+called `--red-base` holding a blue is how a palette rots.
 
 ### The portrait source
 
@@ -65,7 +65,7 @@ metadata the README says the site does not ship.
 
 All colours, radii, shadows and layout constants live in `src/styles/tokens.css`. **Component
 CSS must reference these variables — no raw hex values in a `.vue` file.** That rule is what
-made the green-to-blue recolour a change to one file plus three exceptions.
+made each recolour a change to one file plus three exceptions.
 
 The colour tokens are named by role:
 
@@ -76,19 +76,18 @@ The colour tokens are named by role:
 | `--accent-soft` | secondary button hover border — decorative, never sits behind text |
 | `--accent-tint` | About and Languages cards, kicker, kind pill, language switch ground |
 | `--support-tint` | Skills and Hobbies card grounds — the second, neutral voice |
-| `--highlight` | lightest green — hero and AI kickers, tech pills, contact underlines, `::selection` |
+| `--highlight` | blue-grey — hero and AI kickers, tech pills, contact underlines, `::selection` |
 
 Anything placed behind white text must clear 4.5:1. Check before adding a fill.
 
 ### `--highlight` has rules
 
-`#5bba6f`, the palette's lightest green, is a highlight, not a second accent:
+`#8d99ae`, the palette's blue-grey, is a highlight, not a second accent:
 
-- **as a fill behind `--ink`** — 6.88:1, e.g. the kicker pills;
-- **as text or rules on `--accent-deep`** — 4.31:1, e.g. the tech pills on an open entry
-  (AA for large/bold text only).
+- **as a fill behind `--ink`** — 5.77:1, e.g. the kicker pills;
+- **as text or rules on `--accent-deep`** — 4.69:1, e.g. the tech pills on an open entry.
 
-It fails behind white text (2.41:1). The highlight never appears on paper — the printed
+It fails behind white text (2.88:1). The highlight never appears on paper — the printed
 document is a separate component and uses none of it.
 
 Everything else is scoped CSS inside the component it belongs to. `src/styles/print.css` is

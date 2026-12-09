@@ -6,25 +6,25 @@
  * what makes a palette change a one-file change.
  */
 :root {
-  /* — colour: green, the primary voice —
-     Palette chosen by the site's owner (coolors.co 5bba6f-3fa34d-2a9134-137547-054a29),
-     replacing the earlier steel blue. Only the two darkest steps may carry white
-     text; the lighter ones are a decorative border and the highlight. */
-  --accent-base: #137547; /* primary button, rail fill, language switch, contact band — 5.73:1 on white */
-  --accent-deep: #054a29; /* open timeline entry, AI band, primary button hover — 10.41:1 on white */
-  --accent-soft: #2a9134; /* secondary button hover border — decorative only, never behind text */
-  --accent-tint: #e8f4ea; /* about + languages cards, kicker, kind pill, lang switch — #3fa34d at ~12% */
+  /* — colour: red and navy, the primary voices —
+     Palette chosen by the site's owner (coolors.co 2b2d42-8d99ae-edf2f4-ef233c-d80032).
+     White text sits only on --accent-base and --accent-deep; #ef233c (4.22:1 on
+     white) is too light for that and is used as a decorative border only. */
+  --accent-base: #d80032; /* primary button, rail fill, language switch, contact band — 5.30:1 on white */
+  --accent-deep: #2b2d42; /* open timeline entry, AI band, primary button hover — 13.49:1 on white */
+  --accent-soft: #ef233c; /* secondary button hover border — decorative only, never behind text */
+  --accent-tint: #fce8eb; /* about + languages cards, kicker, kind pill, lang switch — a light tint of the red */
 
   /* — colour: the highlight —
-     The palette's lightest green. A HIGHLIGHT, not an accent: use it as a fill
-     behind dark ink (6.88:1) or as text and rules on --accent-deep (4.31:1 —
-     AA for large/bold text only). Never put it behind white text (2.41:1). */
-  --highlight: #5bba6f;
+     The palette's blue-grey. A HIGHLIGHT, not an accent: use it as a fill behind
+     dark ink (5.77:1) or as text and rules on --accent-deep (4.69:1). Never put it
+     behind white text (2.88:1). */
+  --highlight: #8d99ae;
 
-  /* — colour: graphite, the second voice —
-     Taken from the suit and tie. It grounds the Skills and Hobbies cards, which
-     keeps them neutral against the green cards. */
-  --support-tint: #e9ecef;
+  /* — colour: the second voice —
+     The palette's near-white blue. It grounds the Skills and Hobbies cards,
+     keeping them neutral against the red-tinted cards. */
+  --support-tint: #edf2f4;
 
   /* — colour: grounds and ink — */
   --card-ground: #fbfaf9; /* closed timeline entry */
