@@ -165,10 +165,10 @@ function toggle() {
   opacity: 1;
 }
 
-/* The handoff capped this at 62ch; the owner chose full width so the summary
-   lines up with the bullet grid beneath it. */
+/* The handoff capped this at 62ch, which left the summary visibly short of
+   the bullet grid on tablets; the owner chose 90% of the column instead. */
 .entry-summary {
-  max-width: 80%;
+  max-width: 90%;
   font-size: 15.5px;
   line-height: 1.55;
   text-wrap: pretty;
