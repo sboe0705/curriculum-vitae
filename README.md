@@ -97,12 +97,13 @@ then flag every `Localized<T>` that owes a translation — the `ui` block and ea
 
 ## The portrait
 
-`src/assets/portrait.webp` (27 KB) with `portrait.jpg` (55 KB) as the fallback, served from a
+`src/assets/portrait.webp` (26 KB) with `portrait.jpg` (49 KB) as the fallback, served from a
 `<picture>` element. Both are pre-cropped to the 320×380 hero slot at 2× (640×760) and stripped
 of EXIF, so no camera model or timestamp ships with the page.
 
 To replace it, regenerate both files at 640×760 from the original and keep the filenames — no
-code change needed. The original is `src/assets/portrait-source.jpg` (1789×2683). Nothing
+code change needed. The original is `src/assets/portrait-source.jpg` (2576×1720, landscape; the hero crop is
+x 1150–2245, y 15–1315). Nothing
 imports it, so it is never bundled — it sits there purely so a re-crop does not need a file
 from outside the repository.
 
@@ -130,9 +131,9 @@ translation. Neither has been reviewed by a lawyer — see the checklist below.
 ## Colours
 
 The palette is red (`#d80032`) and navy (`#2b2d42`) with a blue-grey highlight (`#8d99ae`)
-and a near-white blue second ground (`#edf2f4`), chosen by the site's owner. The shirt in the
-shipped portrait was recoloured red to match; `portrait-source.jpg` still shows the original
-blue. See `CLAUDE.md` for the accessibility measurements.
+and a near-white blue second ground (`#edf2f4`), chosen by the site's owner. The purple in the
+shirt's check was recoloured red in the shipped portrait to match; `portrait-source.jpg` still
+shows the original purple. See `CLAUDE.md` for the accessibility measurements.
 
 Everything lives in `src/styles/tokens.css`. No component contains a raw hex value, so
 recolouring the site is a one-file edit.

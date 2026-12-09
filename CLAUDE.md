@@ -53,15 +53,16 @@ called `--red-base` holding a blue is how a palette rots.
 
 ### The portrait source
 
-`src/assets/portrait-source.jpg` is the uncropped original (1789×2683) the two hero images and
-every measurement above were derived from. It is kept only so a re-crop needs nothing external.
-It still shows the original blue shirt: the shipped crops were recoloured red to match the
-palette, so a re-crop has to repeat that step.
+`src/assets/portrait-source.jpg` is the uncropped original (2576×1720, landscape) the two hero
+images were cut from (x 1150–2245, y 15–1315, scaled to 640×760). It is kept only so a re-crop
+needs nothing external. It still shows the original purple-and-navy check shirt: in the shipped
+crops the purple (hue ≈300°) was shifted to the red of `--accent-base` (346°), keeping
+saturation and brightness, so a re-crop has to repeat that step.
 
-**Nothing may import it.** Vite bundles what is imported, and the source still carries its
-camera EXIF (make, model, exposure — no GPS), whereas the shipped `portrait.webp` /
-`portrait.jpg` are stripped. Importing it would both quadruple the payload and start shipping
-metadata the README says the site does not ship.
+**Nothing may import it.** Vite bundles what is imported: importing it would quadruple the
+payload. The shipped `portrait.webp` / `portrait.jpg` are stripped of all metadata; the source
+carries only a minimal EXIF block (orientation, no camera data, no GPS), but a future
+replacement may carry more.
 
 ## Styling
 
