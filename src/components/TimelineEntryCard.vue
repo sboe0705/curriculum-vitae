@@ -165,8 +165,9 @@ function toggle() {
   opacity: 1;
 }
 
+/* The handoff capped this at 62ch; the owner chose full width so the summary
+   lines up with the bullet grid beneath it. */
 .entry-summary {
-  max-width: 62ch;
   font-size: 15.5px;
   line-height: 1.55;
   text-wrap: pretty;
@@ -208,15 +209,6 @@ function toggle() {
   font-size: 11.5px;
   font-weight: 600;
   line-height: 1;
-}
-
-/* Below the desktop width the card is narrower than the bullet grid's
-   natural reach, so the 62ch measure left the summary visibly short of the
-   bullets beneath it (reported on an iPad). Let it span the column. */
-@media screen and (max-width: 1179px) {
-  .entry-summary {
-    max-width: none;
-  }
 }
 
 /* Only .entry's columns collapse — .entry-detail's 0fr → 1fr rows are the
