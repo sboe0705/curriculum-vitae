@@ -177,13 +177,13 @@ export const cv: CvData = {
       },
       kicker: 'Platform & DevOps · Stuttgart',
       h1: 'Sebastian Böhm',
-      lead: 'Platform & DevOps engineer with some twenty years of Java experience: CI/CD, Kubernetes on AWS, developer experience and AI-assisted development. Before that, application development in consulting and retail, starting with a cooperative degree at Alcatel-Lucent and Bell Labs.',
+      lead: 'Platform & DevOps engineer with some twenty years of Java experience: CI/CD, Kubernetes on AWS, developer experience and AI-assisted development. Before that, application development in consulting and retail, starting with a dual study programme at Alcatel-Lucent and Bell Labs.',
       ctaMail: 'Write an email',
       ctaPdf: 'Get the PDF',
       photoNote: 'Sebastian Böhm, Stuttgart region.',
       photoAlt: 'Portrait photograph of Sebastian Böhm',
       aboutTitle: 'About me',
-      about: 'I started in 2005 on a cooperative degree at Alcatel-Lucent, including a term at Bell Labs. Then came Java application development in consulting and retail, and since 2017 the technology side at msg life: build and release processes, Kubernetes on AWS, test environments and internal tools. The common thread: making things operable rather than merely finished — and today, above all, equipping development teams to deliver faster and more independently.',
+      about: 'I started in 2005 on a dual study programme at Alcatel-Lucent, including a term at Bell Labs. Then came Java application development in consulting and retail, and since 2017 the technology side at msg life: build and release processes, Kubernetes on AWS, test environments and internal tools. The common thread: making things operable rather than merely finished — and today, above all, equipping development teams to deliver faster and more independently.',
       ai: {
         kicker: 'How I work today',
         title: 'AI as an everyday tool',
@@ -325,7 +325,7 @@ export const cv: CvData = {
           role: 'German university-entrance qualification (Abitur)',
           place: 'Lennestadt, Germany',
           summary:
-            'Secondary school diploma with a maths and science focus — the basis for the cooperative degree in information technology that followed.',
+            'Secondary school diploma with a maths and science focus — the basis for the dual study programme in information technology that followed.',
           bullets: [],
           credentials: 'Abitur grade 1.9',
         },
@@ -357,10 +357,10 @@ export const cv: CvData = {
         },
         en: {
           period: 'Oct 2005 – Sep 2008',
-          role: 'Cooperative degree in information technology, network and software engineering — Dipl.-Ing. (BA)',
+          role: 'Dual study programme in Information Technology, Network and Software Engineering — Dipl.-Ing. (BA)',
           place: 'Stuttgart, Germany',
           summary:
-            'Three-year cooperative degree at the Stuttgart state academy, with practical terms in four of the company’s engineering units — including Bell Labs Germany and an assignment in the USA.',
+            'Three-year dual study programme at Berufsakademie Stuttgart, today’s Baden-Wuerttemberg Cooperative State University (DHBW), with practical phases in four of the company’s engineering units — including Bell Labs Germany and an assignment in the USA.',
           bullets: [
             'Alcatel University: a messenger with additional image transfer (NetPaint)',
             'Mobile Access Division: an application reading data from the Ethernet interface of a mobile base station',
