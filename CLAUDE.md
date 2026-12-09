@@ -41,25 +41,15 @@ What carries over from it, and must be respected:
   declarations listed under "Desktop-only" below it is now the entire layout specification.
 - **`src/data/cv.ts` is the content**, superseding the handoff's `cv-data.json`.
 
-### The one deliberate deviation: the palette
+### The palette
 
-Every metric follows the handoff. The **colours do not**, and this was an explicit decision by
-the site's owner after the real portrait arrived — do not "restore" the green thinking it is
-drift.
+Every metric follows the handoff; the colours do not. The palette was chosen by the site's owner
+(coolors.co `5bba6f-3fa34d-2a9134-137547-054a29`), replacing an interim steel blue. White text
+sits only on the two darkest steps: `--accent-base` (`#137547`) is 5.73:1 and `--accent-deep`
+(`#054a29`) 10.41:1 against white.
 
-The approved design led with green (`#2f9c62`) and used blue as a second voice. The photograph
-contains **no green whatsoever** (measured: 0.00% green pixels against 7.36% blue) — it is a
-charcoal suit, a silver tie and a cornflower shirt. So blue was promoted to the primary voice
-and green retired entirely; the Skills and Hobbies cards, previously green tint, now sit on a
-graphite tint drawn from the suit.
-
-This also fixed an accessibility defect in the original design: white 14px bold on `#2f9c62` is
-**3.47:1**, below the WCAG AA threshold of 4.5:1, and it affected the primary button and every
-active filter chip. All current fills clear AA — `--accent-base` is 6.96:1 and `--accent-deep`
-9.95:1 against white.
-
-Because green is gone, the token names are roles (`--accent-*`, `--support-*`), not hues. Keep
-it that way: a token called `--green-base` holding a blue is how a palette rots.
+The token names are roles (`--accent-*`, `--support-*`), not hues. Keep it that way: a token
+called `--blue-base` holding a green is how a palette rots.
 
 ### The portrait source
 
@@ -86,23 +76,20 @@ The colour tokens are named by role:
 | `--accent-soft` | secondary button hover border — decorative, never sits behind text |
 | `--accent-tint` | About and Languages cards, kicker, kind pill, language switch ground |
 | `--support-tint` | Skills and Hobbies card grounds — the second, neutral voice |
-| `--highlight` | the shirt blue — hero and AI kickers, tech pills, contact underlines, `::selection` |
+| `--highlight` | lightest green — hero and AI kickers, tech pills, contact underlines, `::selection` |
 
 Anything placed behind white text must clear 4.5:1. Check before adding a fill.
 
 ### `--highlight` has rules
 
-`#a8c4ee` is sampled from the shirt in the portrait (lit collar measured at hue 224°, nudged to
-216° so it sits in `--accent-base`'s family rather than leaning violet against it). It is a
-highlight, not a second accent, and it only works two ways:
+`#5bba6f`, the palette's lightest green, is a highlight, not a second accent:
 
-- **as a fill behind `--ink`** — 9.33:1, e.g. the kicker pills;
-- **as text or rules on `--accent-deep`** — 5.59:1, e.g. the tech pills on an open entry.
+- **as a fill behind `--ink`** — 6.88:1, e.g. the kicker pills;
+- **as text or rules on `--accent-deep`** — 4.31:1, e.g. the tech pills on an open entry
+  (AA for large/bold text only).
 
-It fails everywhere else: 3.91:1 behind white text, and 1.68:1 against the page ground, where a
-hairline in it is effectively invisible. That is why the secondary button's hover border kept
-`--accent-soft` instead. The highlight never appears on paper at all — the printed document is
-a separate component and uses none of it.
+It fails behind white text (2.41:1). The highlight never appears on paper — the printed
+document is a separate component and uses none of it.
 
 Everything else is scoped CSS inside the component it belongs to. `src/styles/print.css` is
 global but no longer styles anything: it only hides the screen layout — see "The printed

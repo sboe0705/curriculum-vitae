@@ -6,36 +6,24 @@
  * what makes a palette change a one-file change.
  */
 :root {
-  /* — colour: steel blue, the primary voice —
-     The handoff's 2a design led with green (#2f9c62) and used blue as its
-     second voice. That was changed deliberately once the real portrait
-     arrived: the photograph contains no green at all (measured: 0.00% green
-     pixels) and is built from a charcoal suit, a silver tie and a cornflower
-     shirt. Leading with the design's own blue ties the page to the portrait
-     and fixes an accessibility defect — white 14px bold on the old green was
-     3.47:1, below the 4.5:1 WCAG AA threshold. Every value below clears it. */
-  --accent-base: #17607f; /* primary button, rail fill, language switch, contact band — 6.96:1 on white */
-  --accent-deep: #10485e; /* open timeline entry, AI band, primary button hover — 9.95:1 on white */
-  --accent-soft: #2f9fc9; /* secondary button hover border — decorative only, never behind text */
-  --accent-tint: #e7f2f8; /* about + languages cards, kicker, kind pill, lang switch */
+  /* — colour: green, the primary voice —
+     Palette chosen by the site's owner (coolors.co 5bba6f-3fa34d-2a9134-137547-054a29),
+     replacing the earlier steel blue. Only the two darkest steps may carry white
+     text; the lighter ones are a decorative border and the highlight. */
+  --accent-base: #137547; /* primary button, rail fill, language switch, contact band — 5.73:1 on white */
+  --accent-deep: #054a29; /* open timeline entry, AI band, primary button hover — 10.41:1 on white */
+  --accent-soft: #2a9134; /* secondary button hover border — decorative only, never behind text */
+  --accent-tint: #e8f4ea; /* about + languages cards, kicker, kind pill, lang switch — #3fa34d at ~12% */
 
   /* — colour: the highlight —
-     The shirt from the portrait: a light cornflower blue, measured at hue 224°
-     from the lit collar and nudged to 216° so it sits in the same family as
-     --accent-base (198°) instead of leaning violet against it.
-
-     It is a HIGHLIGHT, not an accent: too light to carry white text and almost
-     invisible as a hairline on the page ground (1.68:1). Use it only two ways —
-     as a fill behind dark ink (9.33:1), or as text and rules on the deep blue
-     panels (5.59:1), which is exactly how the shirt reads against the suit.
-     Never put it behind white text. */
-  --highlight: #a8c4ee;
+     The palette's lightest green. A HIGHLIGHT, not an accent: use it as a fill
+     behind dark ink (6.88:1) or as text and rules on --accent-deep (4.31:1 —
+     AA for large/bold text only). Never put it behind white text (2.41:1). */
+  --highlight: #5bba6f;
 
   /* — colour: graphite, the second voice —
      Taken from the suit and tie. It grounds the Skills and Hobbies cards, which
-     the original design set in green tint. Blue and graphite sit at nearly the
-     same lightness and are told apart by saturation (55% vs 16%) — the same
-     trick the handoff used with its two tints, which differed by hue instead. */
+     keeps them neutral against the green cards. */
   --support-tint: #e9ecef;
 
   /* — colour: grounds and ink — */
