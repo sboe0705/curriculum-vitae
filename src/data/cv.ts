@@ -136,7 +136,7 @@ export const cv: CvData = {
         { k: 'Schwerpunkt', v: 'Plattform, CI/CD & KI' },
         { k: 'Erfahrung', v: 'seit 2005' },
       ],
-      footerTitle: 'Sprechen wir.',
+      footerTitle: 'Lassen Sie uns sprechen.',
       contacts: [
         {
           k: 'E-Mail',
