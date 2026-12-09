@@ -210,6 +210,15 @@ function toggle() {
   line-height: 1;
 }
 
+/* Below the desktop width the card is narrower than the bullet grid's
+   natural reach, so the 62ch measure left the summary visibly short of the
+   bullets beneath it (reported on an iPad). Let it span the column. */
+@media screen and (max-width: 1179px) {
+  .entry-summary {
+    max-width: none;
+  }
+}
+
 /* Only .entry's columns collapse — .entry-detail's 0fr → 1fr rows are the
    reveal mechanism and must stay exactly as they are. */
 @media screen and (max-width: 900px) {
