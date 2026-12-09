@@ -39,7 +39,6 @@ const { t } = useLanguage()
    timeline summaries and the AI band. */
 .about-body {
   max-width: 80%;
-  margin-inline: auto;
   font-size: 15.5px;
   line-height: 1.6;
   text-wrap: pretty;

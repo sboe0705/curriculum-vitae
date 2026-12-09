@@ -64,7 +64,6 @@ const { t } = useLanguage()
    timeline summaries. */
 .ai-body {
   max-width: 80%;
-  margin-inline: auto;
   margin-top: 12px;
   font-size: 15.5px;
   line-height: 1.55;
