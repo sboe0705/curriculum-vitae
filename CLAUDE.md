@@ -57,8 +57,10 @@ called `--red-base` holding a blue is how a palette rots.
 images were cut from (x 1150–2245, y 15–1315, scaled to 640×760). It is kept only so a re-crop
 needs nothing external. It still shows the original purple-and-navy check shirt: in the shipped
 crops the purple (hue ≈300°) was shifted to the red of `--accent-base` (346°), keeping
-saturation and brightness, and the white studio background was toned to `--support-tint`
-(`#edf2f4`) so the photo frame stays visible on the light page card. A re-crop has to repeat
+saturation and brightness, and the white studio background was replaced with `#d3d1cf` — the
+colour the secondary button's border (`--hairline-18` on `--page-card`) renders as — so the photo
+frame stays visible on the light page card. The background is matted by distance from white
+within the region connected to the image border, so teeth and shirt highlights are untouched. A re-crop has to repeat
 both steps.
 
 **Nothing may import it.** Vite bundles what is imported: importing it would quadruple the
