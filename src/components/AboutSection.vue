@@ -35,8 +35,9 @@ const { t } = useLanguage()
   text-transform: uppercase;
 }
 
+/* The handoff capped this at 70ch; the owner chose full width, as for the
+   timeline summaries and the AI band. */
 .about-body {
-  max-width: 70ch;
   font-size: 15.5px;
   line-height: 1.6;
   text-wrap: pretty;
