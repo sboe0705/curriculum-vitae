@@ -53,20 +53,16 @@ called `--red-base` holding a blue is how a palette rots.
 
 ### The portrait source
 
-`src/assets/portrait-source.jpg` is the uncropped original (2576×1720, landscape) the two hero
-images were cut from (x 1150–2245, y 15–1315, scaled to 640×760). It is kept only so a re-crop
-needs nothing external. It still shows the original purple-and-navy check shirt: in the shipped
-crops the purple (hue ≈300°) was shifted to the red of `--accent-base` (346°), keeping
-saturation and brightness, and the white studio background was replaced with `#d3d1cf` — the
-colour the secondary button's border (`--hairline-18` on `--page-card`) renders as — so the photo
-frame stays visible on the light page card. The background is matted by distance from white
-within the region connected to the image border, so teeth and shirt highlights are untouched. A re-crop has to repeat
-both steps.
+`src/assets/portrait-source.jpg` (916×1088, already 16:19) is the image the two hero files are
+scaled from, to 640×760 with no further crop. It is an AI edit of the 2016 studio photo, made by
+the site's owner: shirt recoloured to a solid red, background replaced with a flat light grey
+(≈ `#d3d1cf`, the colour the secondary button's border renders as on `--page-card`), cropped to
+the hero's aspect. The unedited studio photo (2576×1720) is in git history, e.g.
+`git show 6c209bb:src/assets/portrait-source.jpg`.
 
 **Nothing may import it.** Vite bundles what is imported: importing it would quadruple the
 payload. The shipped `portrait.webp` / `portrait.jpg` are stripped of all metadata; the source
-carries only a minimal EXIF block (orientation, no camera data, no GPS), but a future
-replacement may carry more.
+carries none either, but a future replacement may.
 
 ## Styling
 
