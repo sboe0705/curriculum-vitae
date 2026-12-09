@@ -168,6 +168,8 @@ function toggle() {
 /* The handoff capped this at 62ch; the owner chose full width so the summary
    lines up with the bullet grid beneath it. */
 .entry-summary {
+  max-width: 80%;
+  margin-inline: auto;
   font-size: 15.5px;
   line-height: 1.55;
   text-wrap: pretty;
