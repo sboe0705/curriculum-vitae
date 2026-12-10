@@ -114,8 +114,25 @@ Key contracts:
   handled by `resolveEntries()`. Do not reorder the array to change display order.
 - `resolveEntry()` flattens a `TimelineEntry` to one language, producing the `ResolvedEntry`
   that components render. Components should never index into `entry.content[lang]` themselves.
+- `start` / `end` are ISO dates (`YYYY-MM` or `YYYY`) beside the human `period`. The page
+  ignores them; they exist for the agent exports, where `period` would have to be parsed.
+  Keep the two in step when editing a station.
 - `tech` is a free list — the strings are rendered, never matched against anything. There used
   to be a `meta.filterChips` array that had to match them verbatim; see below.
+
+### The agent exports
+
+`src/data/export.ts` renders `cv` as Markdown, JSON Resume and `llms.txt`; the `cvExports`
+plugin in `vite.config.ts` emits them into `dist/` and serves them in dev. The point is that
+the page is an empty shell without JavaScript, which is what most agent fetchers see. Rules:
+
+- **Generated, never committed.** No copy of the content lives outside `cv.ts`.
+- **Export-only labels go in `ui.export`**, not in `export.ts` — the same no-hard-coded-copy rule
+  as for components.
+- **The JSON Resume output must validate** against the official schema (`@jsonresume/schema`).
+  It did at the time of writing; re-check if you change the mapping.
+- `vite.config.ts` imports `export.ts`, so it is type-checked under `tsconfig.node.json` (no DOM
+  lib). Keep the data modules free of browser APIs.
 
 ## State
 

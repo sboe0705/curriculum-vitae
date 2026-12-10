@@ -9,9 +9,22 @@
       content="Lebenslauf von Sebastian Böhm — Platform- und DevOps-Engineer, Region Stuttgart. CI/CD, Kubernetes auf AWS und KI-gestützte Entwicklung."
     />
     <meta name="color-scheme" content="light" />
+    <!-- The page renders with JavaScript. For agents and parsers that do not
+         run it, the same CV is generated as static text — src/data/export.ts. -->
+    <link rel="alternate" type="text/markdown" hreflang="de" href="cv.de.md" />
+    <link rel="alternate" type="text/markdown" hreflang="en" href="cv.en.md" />
+    <link rel="alternate" type="application/json" hreflang="de" href="resume.de.json" />
+    <link rel="alternate" type="application/json" hreflang="en" href="resume.en.json" />
   </head>
   <body>
     <div id="app"></div>
+    <noscript>
+      <p>
+        Lebenslauf als Text: <a href="cv.de.md">Deutsch</a> · <a href="cv.en.md">English</a>
+        · JSON Resume: <a href="resume.de.json">de</a>, <a href="resume.en.json">en</a>
+        · <a href="llms.txt">llms.txt</a>
+      </p>
+    </noscript>
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>

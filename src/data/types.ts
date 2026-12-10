@@ -38,6 +38,14 @@ export interface TimelineEntry {
   year: string
   kind: EntryKind
   org: string
+  /**
+   * Machine-readable dates, ISO 8601 `YYYY-MM` or `YYYY`. `period` is the
+   * human-readable form and stays the one the page shows; these feed the
+   * agent exports (see export.ts). Omit `start` where it is not known and
+   * `end` while the station is ongoing.
+   */
+  start?: string
+  end?: string
   /** Technology names, rendered as pills on the expanded entry. */
   tech: string[]
   content: Localized<EntryContent>
@@ -104,6 +112,14 @@ export interface LegalStrings {
   copyright: string
 }
 
+/** Labels only the machine-readable exports need — see export.ts. */
+export interface ExportStrings {
+  /** Label of an entry's technology list. */
+  techLabel: string
+  /** Lead-in to the page URL at the top of the Markdown export. */
+  sourceNote: string
+}
+
 /** Every piece of chrome copy for one language. */
 export interface UiStrings {
   kinds: Record<EntryKind, string>
@@ -135,10 +151,13 @@ export interface UiStrings {
   footerTitle: string
   contacts: ContactEntry[]
   legal: LegalStrings
+  export: ExportStrings
 }
 
 export interface CvMeta {
   name: string
+  /** Canonical address of the published page, with trailing slash. */
+  url: string
   defaultLang: Lang
   /** Entry `id` expanded on first load. */
   openByDefault: string

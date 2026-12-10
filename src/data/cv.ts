@@ -17,6 +17,7 @@ import type {
 export const cv: CvData = {
   meta: {
     name: 'Sebastian Böhm',
+    url: 'https://sboe0705.github.io/curriculum-vitae/',
     defaultLang: 'de',
     openByDefault: 'msg',
   },
@@ -160,6 +161,10 @@ export const cv: CvData = {
         label: 'Impressum & Datenschutz',
         copyright: 'Sebastian Böhm',
       },
+      export: {
+        techLabel: 'Technologien',
+        sourceNote: 'Textfassung des Lebenslaufs. Die Webseite:',
+      },
     },
 
     en: {
@@ -300,6 +305,10 @@ export const cv: CvData = {
         label: 'Legal notice & privacy',
         copyright: 'Sebastian Böhm',
       },
+      export: {
+        techLabel: 'Technologies',
+        sourceNote: 'Plain-text version of this CV. The web page:',
+      },
     },
   },
 
@@ -309,6 +318,7 @@ export const cv: CvData = {
       year: '2004',
       kind: 'edu',
       org: 'Gymnasium Maria Königin',
+      end: '2004-06',
       tech: [],
       content: {
         de: {
@@ -337,6 +347,8 @@ export const cv: CvData = {
       year: '2005',
       kind: 'study',
       org: 'Alcatel-Lucent Deutschland AG',
+      start: '2005-10',
+      end: '2008-09',
       tech: ['C++', 'Java', 'Linux', 'TCP/IP', 'DBMS'],
       content: {
         de: {
@@ -379,6 +391,8 @@ export const cv: CvData = {
       year: '2008',
       kind: 'work',
       org: 'Accelsis Technologies GmbH',
+      start: '2008-10',
+      end: '2010-11',
       tech: [
         'Java',
         'J2EE / EJB3',
@@ -428,6 +442,8 @@ export const cv: CvData = {
       year: '2010',
       kind: 'work',
       org: 'GEBIT Solutions',
+      start: '2010-12',
+      end: '2016-12',
       tech: [
         'Java',
         'Spring',
@@ -479,6 +495,7 @@ export const cv: CvData = {
       year: '2017',
       kind: 'work',
       org: 'msg life',
+      start: '2017',
       tech: [
         'Jenkins',
         'Pipeline-as-Code',
@@ -558,6 +575,8 @@ export function resolveEntry(entry: TimelineEntry, lang: Lang): ResolvedEntry {
     year: entry.year,
     kind: entry.kind,
     org: entry.org,
+    start: entry.start,
+    end: entry.end,
     tech: entry.tech,
     ...content,
     kindLabel: cv.ui[lang].kinds[entry.kind],

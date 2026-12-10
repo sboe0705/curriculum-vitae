@@ -51,6 +51,7 @@ src/
   data/
     types.ts        # the content model — Lang, Localized<T>, TimelineEntry, UiStrings …
     cv.ts           # ALL content, in DE and EN. The only file you edit for content changes.
+    export.ts       # the CV as Markdown, JSON Resume and llms.txt, for agents (built, not edited)
   composables/
     useLanguage.ts      # active language, persisted to localStorage
     useTimeline.ts      # which entry is open, which technology chip is active
@@ -78,6 +79,7 @@ the timeline reverses it for display, so a new job goes at the *end*:
   year: '2027',
   kind: 'work',                // work | study | edu | cert
   org: 'ACME GmbH',
+  start: '2027-01',            // ISO dates for the agent exports; omit `end` while ongoing
   tech: ['Java', 'AWS'],       // shown as pills on the expanded entry and in the PDF
   content: {
     de: { period: 'seit 2027', role: '…', place: '…', summary: '…', bullets: ['…'], credentials: '' },
@@ -149,6 +151,23 @@ headings. It follows the language switch, and printing never changes the on-scre
 One thing the site cannot control: the date, page URL and page numbers your browser adds to
 printed pages. Switch them off in the print dialog under *Weitere Einstellungen* →
 *Kopf- und Fußzeilen* (Chrome: *More settings* → *Headers and footers*).
+
+## For agents and parsers
+
+The page renders with JavaScript, so a fetcher that does not run it sees an empty
+`<div id="app">`. The build therefore also writes the CV as static files, generated from
+`cv.ts` by [`src/data/export.ts`](src/data/export.ts) — they cannot drift from the page:
+
+| File | Content |
+| --- | --- |
+| `cv.de.md`, `cv.en.md` | The whole CV as Markdown, one language each |
+| `resume.de.json`, `resume.en.json` | The same in the [JSON Resume](https://jsonresume.org/schema) schema |
+| `cv.json` | The raw content model, every language |
+| `llms.txt` | An [llms.txt](https://llmstxt.org) index pointing at the above |
+
+`index.html` links them via `<link rel="alternate">` and a `<noscript>` block. `npm run dev`
+serves them too. Since this is a project page, `llms.txt` sits under `/curriculum-vitae/`, not
+at the domain root where the convention looks first.
 
 ## Deployment
 
