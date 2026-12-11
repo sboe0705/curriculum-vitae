@@ -160,6 +160,7 @@ export const cv: CvData = {
       legal: {
         label: 'Impressum & Datenschutz',
         copyright: 'Sebastian Böhm',
+        agentHint: 'Für KI-Agenten:',
       },
       export: {
         techLabel: 'Technologien',
@@ -304,6 +305,7 @@ export const cv: CvData = {
       legal: {
         label: 'Legal notice & privacy',
         copyright: 'Sebastian Böhm',
+        agentHint: 'For AI agents:',
       },
       export: {
         techLabel: 'Technologies',

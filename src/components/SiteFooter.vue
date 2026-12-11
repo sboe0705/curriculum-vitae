@@ -22,7 +22,10 @@ function openLegal(event: MouseEvent) {
 <template>
   <footer class="site-footer">
     <span>© {{ year }} {{ legal.copyright }}</span>
-    <a class="legal-link" href="#impressum" @click="openLegal">{{ legal.label }}</a>
+    <span class="agent-hint">
+      {{ legal.agentHint }} <a class="footer-link" href="llms.txt">llms.txt</a>
+    </span>
+    <a class="legal-link footer-link" href="#impressum" @click="openLegal">{{ legal.label }}</a>
   </footer>
 </template>
 
@@ -37,14 +40,14 @@ function openLegal(event: MouseEvent) {
   font-size: 12.5px;
 }
 
-.legal-link {
+.footer-link {
   color: var(--ink-55);
   text-decoration: none;
   border-bottom: 1px solid var(--hairline-14);
   cursor: pointer;
 }
 
-.legal-link:hover {
+.footer-link:hover {
   color: var(--accent-base);
   border-color: var(--accent-base);
 }

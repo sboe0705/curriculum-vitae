@@ -110,6 +110,8 @@ export interface LegalStrings {
    *  privacy information stays findable — see src/data/legal.ts. */
   label: string
   copyright: string
+  /** Footer hint pointing AI agents to llms.txt; the link text is the file name. */
+  agentHint: string
 }
 
 /** Labels only the machine-readable exports need — see export.ts. */
